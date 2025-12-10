@@ -1,0 +1,64 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - separator [ref=e3]
+    - iframe [ref=e8]:
+      - generic [ref=f1e2]:
+        - generic [ref=f1e3]:
+          - checkbox "I'm not a robot" [ref=f1e7]
+          - generic [ref=f1e10]: I'm not a robot
+        - generic [ref=f1e11]:
+          - generic [ref=f1e14]: reCAPTCHA
+          - generic [ref=f1e15]:
+            - link "Privacy" [ref=f1e16] [cursor=pointer]:
+              - /url: https://www.google.com/intl/en/policies/privacy/
+            - text: "-"
+            - link "Terms" [ref=f1e17] [cursor=pointer]:
+              - /url: https://www.google.com/intl/en/policies/terms/
+    - separator [ref=e9]
+    - generic [ref=e10]:
+      - text: About this page
+      - text: Our systems have detected unusual traffic from your computer network. This page checks to see if it's really you sending the requests, and not a robot.
+      - link "Why did this happen?" [ref=e11] [cursor=pointer]:
+        - /url: "#"
+      - generic [ref=e12]:
+        - text: "IP address: 202.177.251.235"
+        - text: "Time: 2025-12-09T05:50:03Z"
+        - text: "URL: https://www.google.com/search?q=Playwright+by+Testers+Talk&sca_esv=35e13a49b6403f13&source=hp&ei=hbg3adaGOPKOseMP_77S-AQ&iflsig=AOw8s4IAAAAAaTfGlilfMNgQGJalxIBfdF8201ZKXDeP&ved=0ahUKEwiW3eXa56-RAxVyR2wGHX-fFE8Q4dUDCBA&uact=5&oq=Playwright+by+Testers+Talk&gs_lp=Egdnd3Mtd2l6IhpQbGF5d3JpZ2h0IGJ5IFRlc3RlcnMgVGFsazIKEAAYAxjqAhiPATIKEAAYAxjqAhiPATIKEAAYAxjqAhiPATIKEAAYAxjqAhiPATIKEAAYAxjqAhiPATIKEAAYAxjqAhiPATIKEAAYAxjqAhiPATIKEAAYAxjqAhiPATIKEAAYAxjqAhiPATIKEAAYAxjqAhiPAUh2UGFYYXABeACQAQCYAQCgAQCqAQC4AQPIAQD4AQGYAgGgAg-oAgqYAw_xBYxDmkNiQ0_YkgcBMaAHALIHALgHAMIHAzMtMcgHDoAIAA&sclient=gws-wiz&sei=ibg3afeNI9uBxc8P1PWHyQg"
+  - iframe [active] [ref=e16]:
+    - dialog [ref=f2e3]:
+      - generic [ref=f2e4]:
+        - generic [ref=f2e7]:
+          - text: Select all squares with
+          - strong [ref=f2e8]: motorcycles
+        - table [ref=f2e11]:
+          - rowgroup [ref=f2e12]:
+            - row [ref=f2e13]:
+              - button [ref=f2e14]
+              - button [ref=f2e17]
+              - button [ref=f2e20]
+              - button [ref=f2e23]
+            - row [ref=f2e26]:
+              - button [active] [ref=f2e27]
+              - button [ref=f2e31]
+              - button [ref=f2e34]
+              - button [ref=f2e37]
+            - row [ref=f2e40]:
+              - button [ref=f2e41]
+              - button [ref=f2e44]
+              - button [ref=f2e47]
+              - button [ref=f2e50]
+            - row [ref=f2e53]:
+              - button [ref=f2e54]
+              - button [ref=f2e57]
+              - button [ref=f2e60]
+              - button [ref=f2e63]
+      - generic [ref=f2e69]:
+        - generic [ref=f2e70]:
+          - button "Get a new challenge" [ref=f2e72] [cursor=pointer]
+          - button "Get an audio challenge" [ref=f2e74] [cursor=pointer]
+          - button "Help" [ref=f2e76] [cursor=pointer]
+        - button "Verify" [ref=f2e78] [cursor=pointer]
+```

@@ -1,0 +1,6 @@
+Post Api Response :- {"bookingid":4203,"booking":{"firstname":"Samson","lastname":"Rempel","totalprice":1538,"depositpaid":true,"bookingdates":{"checkin":"0NaN-aN-aN","checkout":"0NaN-aN-aN"},"additionalneeds":"BreakFast"}}
+Booking Id :- 4203
+Get Api Response :- [{"bookingid":4203}]
+Token Api Request Body :- {"username":"admin","password":"password123"}
+Token :- 115e826d8e01364
+Patch Api Response :- {"firstname":"Testers Talk","lastname":"Rempel","totalprice":1538,"depositpaid":true,"bookingdates":{"checkin":"0NaN-aN-aN","checkout":"0NaN-aN-aN"},"additionalneeds":"BreakFast"}

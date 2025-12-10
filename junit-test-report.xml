@@ -1,0 +1,43 @@
+<testsuites id="" name="" tests="1" failures="1" skipped="0" errors="0" time="2.148837000001222">
+<testsuite name="Chapter_06\09_Mock_APi_Request_Test.spec.ts" timestamp="2025-12-10T08:35:50.697Z" hostname="Google Chrome" tests="1" failures="1" skipped="0" time="0.532" errors="0">
+<testcase name="Mock Api Request  " classname="Chapter_06\09_Mock_APi_Request_Test.spec.ts" time="0.532">
+<failure message="09_Mock_APi_Request_Test.spec.ts:19:5 Mock Api Request  " type="FAILURE">
+<![CDATA[  [Google Chrome] › Chapter_06\09_Mock_APi_Request_Test.spec.ts:19:5 › Mock Api Request   ──────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('more')
+    Expected: visible
+    Error: strict mode violation: getByText('more') resolved to 2 elements:
+        1) <a href="https://playwright.dev/docs/mock" class="text-purple-300 hover:text-purple-300 hover:underline">Learn more on API mocking in Playwright</a> aka getByRole('link', { name: 'Learn more on API mocking in' })
+        2) <li>more</li> aka getByText('more', { exact: true })
+
+    Call log:
+      - Expect "toBeVisible" with timeout 1000ms
+      - waiting for getByText('more')
+
+
+      38 |     await expect(page.getByText('poonam')).toBeVisible();
+      39 |     await expect(page.getByText('chimane')).toBeVisible();
+    > 40 |     await expect(page.getByText('more')).toBeVisible();    
+         |                                          ^
+      41 | })
+        at C:\automation\PlayWrightByBakkapan\tests\Chapter_06\09_Mock_APi_Request_Test.spec.ts:40:42
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\Chapter_06-09_Mock_APi_Request_Test-Mock-Api-Request--Google-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\Chapter_06-09_Mock_APi_Request_Test-Mock-Api-Request--Google-Chrome\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\Chapter_06-09_Mock_APi_Request_Test-Mock-Api-Request--Google-Chrome\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\Chapter_06-09_Mock_APi_Request_Test-Mock-Api-Request--Google-Chrome\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

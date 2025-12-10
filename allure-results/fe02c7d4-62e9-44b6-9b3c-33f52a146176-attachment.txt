@@ -1,0 +1,7 @@
+Post Api Response :- {"bookingid":4458,"booking":{"firstname":"Justus","lastname":"Wolf-Leffler","totalprice":1150,"depositpaid":true,"bookingdates":{"checkin":"0NaN-aN-aN","checkout":"0NaN-aN-aN"},"additionalneeds":"BreakFast"}}
+Booking Id :- 4458
+Get Api Response :- [{"bookingid":4458}]
+Token Api Request Body :- {"username":"admin","password":"password123"}
+Token :- 980099342361dcc
+Patch Api Response :- {"firstname":"Testers Talk","lastname":"Wolf-Leffler","totalprice":1150,"depositpaid":true,"bookingdates":{"checkin":"0NaN-aN-aN","checkout":"0NaN-aN-aN"},"additionalneeds":"BreakFast"}
+Delete Api Response Status :- [object Promise]

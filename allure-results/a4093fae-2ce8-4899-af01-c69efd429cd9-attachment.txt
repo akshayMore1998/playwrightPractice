@@ -1,0 +1,1 @@
+Post Api Response :- {"bookingid":3503,"booking":{"firstname":"Percy","lastname":"Thompson","totalprice":1184,"depositpaid":true,"bookingdates":{"checkin":"0NaN-aN-aN","checkout":"0NaN-aN-aN"},"additionalneeds":"BreakFast"}}

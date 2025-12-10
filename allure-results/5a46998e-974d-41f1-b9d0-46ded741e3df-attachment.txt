@@ -1,0 +1,1 @@
+Post Api Response :- {"bookingid":5027,"booking":{"firstname":"Ozella","lastname":"Dickinson","totalprice":1008,"depositpaid":true,"bookingdates":{"checkin":"2018-01-01","checkout":"2019-01-01"},"additionalneeds":"super bowls"}}

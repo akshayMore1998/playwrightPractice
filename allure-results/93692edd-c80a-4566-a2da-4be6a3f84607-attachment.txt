@@ -1,0 +1,1 @@
+Post Api Response :- {"bookingid":554,"booking":{"firstname":"Arnold","lastname":"Rogahn","totalprice":1905,"depositpaid":true,"bookingdates":{"checkin":"2018-01-01","checkout":"2019-01-01"},"additionalneeds":"super bowls"}}

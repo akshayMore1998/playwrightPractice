@@ -1,0 +1,2 @@
+Alert message is Sample alert
+Alert dialog type is :- alert

@@ -1,0 +1,2 @@
+Alert message is :- Are you sure?
+Alert dialog type is :- confirm

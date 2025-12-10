@@ -1,0 +1,3 @@
+Post Api Response :- {"bookingid":2883,"booking":{"firstname":"Zoila","lastname":"McDermott","totalprice":1922,"depositpaid":true,"bookingdates":{"checkin":"0NaN-aN-aN","checkout":"0NaN-aN-aN"},"additionalneeds":"BreakFast"}}
+Booking Id :- 2883
+Get Api Response :- [{"bookingid":2883}]

@@ -1,0 +1,65 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - separator [ref=e3]
+    - iframe [ref=e8]:
+      - generic [ref=f1e2]:
+        - generic [ref=f1e3]:
+          - checkbox "I'm not a robot" [ref=f1e7]
+          - generic [ref=f1e10]: I'm not a robot
+        - generic [ref=f1e11]:
+          - generic [ref=f1e14]: reCAPTCHA
+          - generic [ref=f1e15]:
+            - link "Privacy" [ref=f1e16] [cursor=pointer]:
+              - /url: https://www.google.com/intl/en/policies/privacy/
+            - text: "-"
+            - link "Terms" [ref=f1e17] [cursor=pointer]:
+              - /url: https://www.google.com/intl/en/policies/terms/
+    - separator [ref=e9]
+    - generic [ref=e10]:
+      - text: About this page
+      - text: Our systems have detected unusual traffic from your computer network. This page checks to see if it's really you sending the requests, and not a robot.
+      - link "Why did this happen?" [ref=e11] [cursor=pointer]:
+        - /url: "#"
+      - generic [ref=e12]:
+        - text: "IP address: 202.177.251.235"
+        - text: "Time: 2025-12-09T05:32:41Z"
+        - text: "URL: https://www.google.com/search?q=Playwright+by+Testers+Talk&sca_esv=61c011a888dcc1e5&source=hp&ei=dbQ3abH2MdqeseMP2d3S2QE&iflsig=AOw8s4IAAAAAaTfChbdXwFA5eAv6iQiD4gWoWsJfPuir&ved=0ahUKEwjxhOvq46-RAxVaT2wGHdmuNBsQ4dUDCBA&uact=5&oq=Playwright+by+Testers+Talk&gs_lp=Egdnd3Mtd2l6IhpQbGF5d3JpZ2h0IGJ5IFRlc3RlcnMgVGFsazIKEAAYAxjqAhiPATIKEAAYAxjqAhiPATIKEAAYAxjqAhiPATIKEAAYAxjqAhiPATIKEAAYAxjqAhiPATIKEAAYAxjqAhiPATIKEAAYAxjqAhiPATIKEAAYAxjqAhiPATIKEAAYAxjqAhiPATIKEAAYAxjqAhiPAUh3UERYRHABeACQAQCYAQCgAQCqAQC4AQPIAQD4AQGYAgGgAhCoAgqYAw_xBWa2gJsIVmcBkgcBMaAHALIHALgHAMIHAzMtMcgHDoAIAA&sclient=gws-wiz&sei=d7Q3aZHKEYirxc8P87Ca0Q0"
+  - iframe [active] [ref=e16]:
+    - dialog [ref=f2e3]:
+      - generic [ref=f2e4]:
+        - generic [ref=f2e7]:
+          - text: Select all squares with
+          - strong [ref=f2e8]: motorcycles
+          - generic [ref=f2e9]: If there are none, click skip
+        - table [ref=f2e12]:
+          - rowgroup [ref=f2e13]:
+            - row [ref=f2e14]:
+              - button [ref=f2e15]
+              - button [ref=f2e18]
+              - button [ref=f2e21]
+              - button [ref=f2e24]
+            - row [ref=f2e27]:
+              - button [ref=f2e28]
+              - button [ref=f2e32]
+              - button [ref=f2e36]
+              - button [ref=f2e39]
+            - row [ref=f2e42]:
+              - button [ref=f2e43]
+              - button [ref=f2e47]
+              - button [active] [ref=f2e50]
+              - button [ref=f2e53]
+            - row [ref=f2e56]:
+              - button [ref=f2e57]
+              - button [ref=f2e60]
+              - button [ref=f2e63]
+              - button [ref=f2e66]
+      - generic [ref=f2e72]:
+        - generic [ref=f2e73]:
+          - button "Get a new challenge" [ref=f2e75] [cursor=pointer]
+          - button "Get an audio challenge" [ref=f2e77] [cursor=pointer]
+          - button "Help" [ref=f2e79] [cursor=pointer]
+        - button "Next" [ref=f2e81] [cursor=pointer]
+```

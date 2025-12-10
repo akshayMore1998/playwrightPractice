@@ -1,0 +1,4 @@
+Post Api Response :- {"bookingid":4912,"booking":{"firstname":"Josefa","lastname":"Douglas","totalprice":1896,"depositpaid":true,"bookingdates":{"checkin":"0NaN-aN-aN","checkout":"0NaN-aN-aN"},"additionalneeds":"BreakFast"}}
+Booking Id :- 4912
+Get Api Response :- [{"bookingid":4912}]
+Token Api Request Body :- {"username":"admin","password":"password123"}

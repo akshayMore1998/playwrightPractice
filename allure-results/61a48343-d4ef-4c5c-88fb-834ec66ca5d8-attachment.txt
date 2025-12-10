@@ -1,0 +1,14 @@
+text of repo is :- PlaywrightTutorialFullCourse
+text of repo is :- PostmanCollectionsByTestersTalk
+text of repo is :- PlaywrightAPITestingTutorial
+text of repo is :- RestAssuredAPITestingFramework
+text of repo is :- PlaywrightTypeScriptTutorialFullCourse
+text of repo is :- CypressTutorialFullCourse
+----------------------
+text of repo is :- PlaywrightTutorialFullCourse
+text of repo is :- PostmanCollectionsByTestersTalk
+text of repo is :- PlaywrightAPITestingTutorial
+text of repo is :- RestAssuredAPITestingFramework
+text of repo is :- PlaywrightTypeScriptTutorialFullCourse
+text of repo is :- CypressTutorialFullCourse
+----------------------
